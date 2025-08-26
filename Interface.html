@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>웹 그림판</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>웹 그림판</h1>
+    
+    <div id="controls-container">
+        <div class="control-group">
+            <label for="colorPicker">색상:</label>
+            <input type="color" id="colorPicker" value="#000000">
+        </div>
+        <div class="control-group">
+            <label for="lineWidth">굵기:</label>
+            <input type="range" id="lineWidth" min="1" max="50" value="5">
+        </div>
+        <div class="control-group">
+            <button id="brushButton" class="active">브러시</button>
+            <button id="eraserButton">지우개</button>
+        </div>
+        <button id="clearButton">모두 지우기</button>
+    </div>
+
+    <canvas id="drawingCanvas" width="800" height="600"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
