@@ -17,6 +17,7 @@ h1 {
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 20px;
 }
@@ -51,4 +52,24 @@ button.active {
     background-color: #5e72e4;
     color: white;
     border-color: #5e72e4;
+}
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+#saveButton {
+    background-color: #2dce89;
+    color: white;
+    border-color: #2dce89;
+}
+#saveButton:hover {
+    background-color: #26b377;
+}
+#clearButton {
+    background-color: #f5365c;
+    color: white;
+    border-color: #f5365c;
+}
+#clearButton:hover {
+    background-color: #e02c50;
 }
